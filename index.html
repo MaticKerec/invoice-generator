@@ -3,30 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Invoice Generator</title>
+  <title>Generator računov</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
   <header class="topbar no-print">
     <div>
-      <p class="eyebrow">SMALL BUSINESS TOOL</p>
-      <h1>Invoice Generator</h1>
+      <p class="eyebrow">ORODJE ZA MALA PODJETJA</p>
+      <h1>Generator računov</h1>
       <p class="muted">Preprosto izdajanje računov za manjša podjetja.</p>
     </div>
+
     <div class="top-actions">
       <button class="btn btn-light" id="newInvoiceBtn" type="button">Nov račun</button>
       <button class="btn btn-primary" id="printBtn" type="button">Natisni / PDF</button>
     </div>
   </header>
-
-  <main class="layout">
-    <section class="editor no-print">
-      <div class="section-heading">
-        <div><p class="eyebrow">UREJANJE</p><h2>Podatki računa</h2></div>
-        <span class="status" id="saveStatus">Ni shranjeno</span>
-      </div>
-
+      <main class="layout">
+        <section class="editor no-print">
+            <div class="section=heading">
+                <div>
+                    <p class="eyebrow">UREJANJE</p>
+                    <h2>Podatki računa</h2>
+                    <span class="status" id="saveStatus">Ni shranjeno</span>
+                </div>
+                </div>
+            </div>
       <div class="form-grid">
         <label>Številka računa<input id="invoiceNumber" readonly></label>
         <label>Datum izdaje<input id="issueDate" type="date"></label>
@@ -34,7 +37,7 @@
         <label>Kraj izdaje<input id="issuePlace" placeholder="npr. Maribor"></label>
       </div>
 
-      <div class="two-columns">
+            <div class="two-columns">
         <div class="panel">
           <h3>Izdajatelj računa</h3>
           <label>Naziv / ime<input id="sellerName" placeholder="Ime podjetja ali s. p."></label>
@@ -57,12 +60,13 @@
           <label>E-pošta<input id="clientEmail" type="email" placeholder="stranka@email.si"></label>
         </div>
       </div>
-
-      <div class="items-heading">
+  
+    <div class="items-heading">
         <h3>Postavke</h3>
         <button class="btn btn-outline btn-small" id="addItemBtn" type="button">+ Dodaj postavko</button>
       </div>
       <div id="itemsContainer" class="items-container"></div>
+
 
       <div class="panel notes-panel">
         <label>Opombe / način plačila<textarea id="notes" rows="3" placeholder="npr. Plačilo na transakcijski račun."></textarea></label>
@@ -72,7 +76,6 @@
         <button class="btn btn-primary" id="printBtnBottom" type="button">Natisni / PDF</button>
       </div>
     </section>
-
     <aside class="preview-column">
       <div class="preview-label no-print"><span>Predogled računa</span><span class="live-dot">● V ŽIVO</span></div>
       <article class="invoice-paper" id="invoicePreview">
@@ -106,15 +109,15 @@
       </article>
     </aside>
   </main>
-
-  <section class="history-section no-print">
+   <section class="history-section no-print">
     <div class="section-heading">
       <div><p class="eyebrow">ARHIV</p><h2>Zgodovina računov</h2></div>
       <button class="btn btn-outline btn-small" id="exportCsvBtn" type="button">Izvozi CSV</button>
     </div>
     <input id="historySearch" class="search-input" placeholder="Išči po številki računa ali stranki ...">
     <div class="history-list" id="historyList"><p class="empty-state">Računov še ni. Ko račun shraniš, se bo prikazal tukaj.</p></div>
-  </section>
+        </section>
+    </main>
   <footer class="no-print">Invoice Generator · Podatki se shranjujejo lokalno v tem brskalniku.</footer>
 </body>
 </html>
